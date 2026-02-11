@@ -1,0 +1,6 @@
+results/
+fine_tuned_model/
+__pycache__/
+*.pt
+*.bin
+*.model
